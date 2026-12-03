@@ -1,0 +1,22 @@
+{
+  "T1059.001": {
+    "name": "PowerShell",
+    "url": "https://attack.mitre.org/techniques/T1059/001/"
+  },
+  "T1486": {
+    "name": "Data Encrypted for Impact",
+    "url": "https://attack.mitre.org/techniques/T1486/"
+  },
+  "T1566.001": {
+    "name": "Spearphishing Attachment",
+    "url": "https://attack.mitre.org/techniques/T1566/001/"
+  },
+  "T1110": {
+    "name": "Brute Force",
+    "url": "https://attack.mitre.org/techniques/T1110/"
+  },
+  "T1078": {
+    "name": "Valid Accounts",
+    "url": "https://attack.mitre.org/techniques/T1078/"
+  }
+}

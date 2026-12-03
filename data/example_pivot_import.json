@@ -1,0 +1,12 @@
+[
+  {
+    "event_id": "CG-003-PIVOT-01",
+    "case_id": "CG-003",
+    "timestamp": "2026-12-02T09:18:00+00:00",
+    "host": "HR-WS03",
+    "user": "employee03",
+    "category": "network_connection",
+    "description": "Synthetic additional DNS observation; association requires review.",
+    "domain": "review.invalid"
+  }
+]

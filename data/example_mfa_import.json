@@ -1,0 +1,12 @@
+[
+  {
+    "event_id": "CG-004-MFA-01",
+    "case_id": "CG-004",
+    "timestamp": "2026-12-02T09:23:00+00:00",
+    "host": "VPN-WS04",
+    "user": "employee04",
+    "category": "mfa_review",
+    "description": "Synthetic follow-up record: MFA outcome was not retained by the training identity provider; user confirmation is still missing.",
+    "context": "outcome_unknown"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "case_id": "CG-001",
+    "alert_id": "AL-001",
+    "title": "Suspicious PowerShell execution",
+    "timestamp": "2026-12-01T09:07:00+00:00",
+    "host": "FIN-WS07",
+    "user": "analyst07",
+    "severity": "High",
+    "description": "Simulated upstream endpoint security alert; review related evidence before making a decision."
+  },
+  {
+    "case_id": "CG-002",
+    "alert_id": "AL-002",
+    "title": "Potential ransomware activity",
+    "timestamp": "2026-12-02T09:12:00+00:00",
+    "host": "OPS-WS02",
+    "user": "operator02",
+    "severity": "Critical",
+    "description": "Simulated upstream endpoint security alert; review related evidence before making a decision."
+  },
+  {
+    "case_id": "CG-003",
+    "alert_id": "AL-003",
+    "title": "Phishing-related endpoint activity",
+    "timestamp": "2026-12-02T09:17:00+00:00",
+    "host": "HR-WS03",
+    "user": "employee03",
+    "severity": "High",
+    "description": "Simulated upstream endpoint security alert; review related evidence before making a decision."
+  },
+  {
+    "case_id": "CG-004",
+    "alert_id": "AL-004",
+    "title": "Possible credential compromise",
+    "timestamp": "2026-12-02T09:22:00+00:00",
+    "host": "VPN-WS04",
+    "user": "employee04",
+    "severity": "Medium",
+    "description": "Simulated upstream endpoint security alert; review related evidence before making a decision."
+  },
+  {
+    "case_id": "CG-005",
+    "alert_id": "AL-005",
+    "title": "Administrative script alert",
+    "timestamp": "2026-12-02T09:27:00+00:00",
+    "host": "IT-WS05",
+    "user": "admin05",
+    "severity": "High",
+    "description": "Simulated upstream endpoint security alert; review related evidence before making a decision."
+  }
+]

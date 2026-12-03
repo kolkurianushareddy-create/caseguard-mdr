@@ -1,0 +1,42 @@
+[
+  {
+    "type": "ip",
+    "value": "192.0.2.77",
+    "description": "Training indicator A",
+    "confidence": "High",
+    "source": "CaseGuard synthetic reference list (not live intelligence)",
+    "last_reviewed": "2026-12-02T00:00:00+00:00"
+  },
+  {
+    "type": "ip",
+    "value": "198.51.100.42",
+    "description": "Training indicator B",
+    "confidence": "High",
+    "source": "CaseGuard synthetic reference list (not live intelligence)",
+    "last_reviewed": "2026-12-02T00:00:00+00:00"
+  },
+  {
+    "type": "domain",
+    "value": "attachment-test.invalid",
+    "description": "Training domain indicator",
+    "confidence": "High",
+    "source": "CaseGuard synthetic reference list (not live intelligence)",
+    "last_reviewed": "2026-12-02T00:00:00+00:00"
+  },
+  {
+    "type": "sha256",
+    "value": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "description": "Training attachment digest",
+    "confidence": "High",
+    "source": "CaseGuard synthetic reference list (not live intelligence)",
+    "last_reviewed": "2026-12-02T00:00:00+00:00"
+  },
+  {
+    "type": "sha256",
+    "value": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "description": "Training executable digest",
+    "confidence": "High",
+    "source": "CaseGuard synthetic reference list (not live intelligence)",
+    "last_reviewed": "2026-12-02T00:00:00+00:00"
+  }
+]
