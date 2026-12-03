@@ -120,3 +120,29 @@ TEST_RESULTS.md     Verification record
 ```
 
 Built with AI-assisted development; the application is an independent educational demonstration. No enterprise performance or detection accuracy claims are made.
+
+
+
+
+## Application Screenshots
+
+### MDR Investigation Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Investigation Console
+![Investigation Console](screenshots/image.png)
+
+### Security Investigation Workspace
+![Investigation](screenshots/Screenshot%202026-12-02%20204244.png)
+
+### Advanced Investigation View 1
+![Investigation View 1](screenshots/Screenshot%202026-12-03%20073306.png)
+
+### Advanced Investigation View 2
+![Investigation View 2](screenshots/Screenshot%202026-12-03%20073315.png)
+
+### Advanced Investigation View 3
+![Investigation View 3](screenshots/Screenshot%202026-12-03%20073325.png)
+
+### Advanced Investigation View 4
+![Investigation View 4](screenshots/Screenshot%202026-12-03%20073334.png)
