@@ -1,5 +1,7 @@
 # CaseGuard | MDR Investigation & Threat Hunting
 
+[![Backend Tests](https://github.com/kolkurianushareddy-create/caseguard-mdr/actions/workflows/tests.yml/badge.svg)](https://github.com/kolkurianushareddy-create/caseguard-mdr/actions/workflows/tests.yml)
+
 CaseGuard is a local, educational Managed Detection and Response (MDR) analyst workspace for investigating existing endpoint alerts. It reconstructs security events, correlates evidence, supports human-reviewed triage and escalation, and records investigation and response-planning decisions.
 
 **Independent portfolio project — not a Sophos product or integration.** All included alerts, endpoint events, threat intelligence and software vulnerability references are synthetic. No live monitoring, malware execution, actual response execution or external reputation queries are performed.
